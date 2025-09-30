@@ -23,17 +23,13 @@ from dataclasses import dataclass
 import logging
 
 # Telegram Bot Configuration
-TELEGRAM_BOT_TOKEN = "1152734629:AAFyNyy7Y1hc3wQauE5JZLOuKVGUgDdfHZo"
-TELEGRAM_CHAT_ID = "-1001445199965"
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
 
 # Research Configuration
 RESEARCH_TOPICS = [
-    "multi-agent systems pentest",
-    "pentest ai agentic", 
-    "threat intelligence agentic",
-    "soc automation agentic",
-    "ai security testing",
-    "autonomous penetration testing"
+    "",
+    ""
 ]
 
 # Quality scoring weights
