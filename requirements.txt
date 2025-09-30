@@ -1,0 +1,11 @@
+# Requirements for Unified Research Agent
+# Core dependencies
+requests>=2.32.0
+python-telegram-bot>=20.0
+
+# Optional dependencies (already installed in research_env)
+# langchain-core>=0.3.0
+# langchain-ollama>=0.3.0
+
+# System dependencies
+typing-extensions>=4.15.0
